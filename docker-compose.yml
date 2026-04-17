@@ -1,0 +1,47 @@
+services:
+  surrealdb:
+    image: surrealdb/surrealdb:v2
+    command: start --log info --user root --pass root rocksdb:/mydata/mydatabase.db
+    user: root  # Required for bind mounts on Linux
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./surreal_data:/mydata
+    environment:
+      - SURREAL_EXPERIMENTAL_GRAPHQL=true
+    restart: always
+    pull_policy: always
+
+  open_notebook:
+    # Remove or comment out the image line so it doesn't pull from Docker Hub
+    # image: lfnovo/open_notebook:v1-latest
+
+    # Add this to build from your local Dockerfile
+    build:
+      context: .
+      dockerfile: Dockerfile   # or Dockerfile.single if you're using that
+
+    ports:
+      - "8502:8502"  # Web UI
+      - "5055:5055"  # REST API
+
+    environment:
+      - OPEN_NOTEBOOK_ENCRYPTION_KEY=change-me-to-a-secret-string
+      - SURREAL_URL=ws://surrealdb:8000/rpc
+      - SURREAL_USER=root
+      - SURREAL_PASSWORD=root
+      - SURREAL_NAMESPACE=open_notebook
+      - SURREAL_DATABASE=open_notebook
+
+    volumes:
+      - ./notebook_data:/app/data
+
+    # Optional but recommended for development:
+    # - ./:/app                  # ← Live code reload (changes reflect without rebuild)
+    # - /app/node_modules        # Protect container's node_modules
+    # - /app/.next               # Optional for Next.js
+
+    depends_on:
+      - surrealdb
+    restart: always
+    # pull_policy: never         # Optional: prevents accidental pulls

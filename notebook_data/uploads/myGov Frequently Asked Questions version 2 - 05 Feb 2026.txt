@@ -1,0 +1,209 @@
+1. How to register on myGov?
+First, visit the www.mygov.bd portal or open the myGov app. From the myGov home page, click
+on the Registration button to access the registration page. Then, enter your name (in English)
+and mobile number, and click on the Registration button.
+A 6-digit OTP will be sent to your mobile number via SMS. Enter the OTP in the designated field
+to complete the verification process. After that, set a password of your choice to complete the
+registration.
+
+2. How can a myGov profile be verified?
+The myGov profile verification process is currently suspended.
+
+3. What information/documents can be stored in the myGov profile?
+Personal information and various documents can be stored in the myGov profile, such as:
+photograph, National ID card, passport, birth registration certificate, TIN certificate, signature,
+SSC certificate, latest educational qualification certificate, and curriculum vitae (CV).
+If information and documents are saved in the profile, they will be automatically attached to any
+service application where they are required. The applicant will not need to re-enter information or
+upload documents again.
+The information and documents stored in the profile can be updated and kept current by making
+changes from time to time.
+
+4. How can documents be stored in the myGov profile?
+Yes, necessary documents can be stored in the myGov profile. To do this, go to the Documents
+option in the profile and select Upload Documents. Then, choose the desired document type from
+the list and upload the corresponding document using the Upload Document option. Finally, click
+the Upload button to save the document.
+The document size must not exceed 2 MB, and the file format for uploading must be JPG, JPEG,
+or PNG.
+
+5. What are the benefits of the information and documents stored in the myGov
+profile?
+The information and documents stored on the myGov platform will be automatically attached to
+the application form when submitting any application. The applicant will not need to re-enter the
+information or upload the documents again.
+
+6. Is a myGov account mandatory to access government services?
+Yes, it is mandatory. For all government services provided through myGov, having a myGov
+account is required to access those services.
+
+7. How can one log in to myGov?
+First, visit the www.mygov.bd portal or open the myGov app. Then, click on the Citizen Login
+button, which will take you to the login page. Enter your mobile number (in English) and
+password, and click the Login button to access your account.
+
+8. How can one contact myGov for any service-related queries?
+First, visit the www.mygov.bd portal or open the myGov app. Then, click on the Helpdesk button
+located on the top left of the myGov homepage to go to the relevant page. From there, you will
+find the options for “Information Service” and “Technical Service.”
+By clicking on “Information Service”, you can call the National Call Center at 333-0-2.
+For urgent technical assistance with an application, click on “Technical Service” in the Helpdesk
+section to access a Google Form, where you can fill in the details of your issue and submit it to
+receive technical support.
+Additionally, many queries can also be resolved by referring to the myGov Frequently Asked
+Questions (FAQ) section.
+
+9. How can I find my desired service on myGov?
+There are several ways to find the services provided on the myGov platform. First, visit the
+www.mygov.bd portal or open the myGov app. Then:
+a) Using the Search option, you can find your desired service by entering text commands.
+b) Through the Sector-based Services option, you can explore services based on different
+sectors.
+c) Using the Ministry/Office-based Services option, you can search for services provided by a
+specific ministry or department.
+d) Through the Service Recipients option, you can find services according to the type of service
+recipient.
+
+10. How can one apply for a service through myGov?
+First, log in to the www.mygov.bd portal or the myGov app. Then, find the desired service and
+click on its name to review the provided information about the service. After preparing all the
+required documents according to the information, if you decide to apply, click the “Apply” button
+to go to the application form.
+Fill out the application form, upload the necessary attachments, and complete the payment (if
+applicable) to submit the application. Once the service process is completed, you will receive a
+notification on your mobile, and you can also confirm completion from your personal dashboard.
+The document can then be downloaded from the Download option in the personal dashboard.
+Additionally:
+a) The video tutorial can be viewed to understand the service application process.
+b) Assistance can be obtained from the National Call Center at 333-0-2.
+
+11. I submitted an application on myGov a long time ago, but haven’t received
+any updates. What should I do?
+The myGov platform is an online system for submitting applications and receiving services from
+various government departments. First, check your personal dashboard to see if your application
+has been sent to the relevant department.
+If you still do not receive any updates for an application submitted a long time ago, you can call
+the National Call Center at 333-0-2 to request support.
+
+12. Where can I find information about any of myGov service or how can I
+learn about a service?
+First, locate the desired service on the myGov platform. Then, click on the service name to go to
+the service information page. From there, you can find important details such as the required
+documents, service fees, and the service delivery timeline.
+
+13. Documents are not uploading in the application form attachments. What
+should I do?
+a) Verify that your document is in PDF, PNG, JPG, or JPEG format.
+Note: For the Foreign-bound Document Verification service, PDF files cannot be uploaded in
+the application form.
+b) For each attachment, ensure that the file is uploaded according to the file size specified in the
+application form instructions.
+
+14. How can documents be attached to a myGov application form?
+First, go to the attachments section of the application form. Documents stored in your profile will
+be automatically linked to the relevant attachment fields.
+For documents not uploaded in your profile, click the Upload button on the right side of the
+attachment field. Then, select the specific document to attach it.
+The document must be in PDF, PNG, JPG, or JPEG format (as per the application form
+instructions), and the file size must be within the maximum limit specified in the application
+form.
+
+15. How can a saved application be submitted later?
+From your personal dashboard, click on the saved application to go to the application details
+page. Then, click the “Edit” button to make any necessary changes and resubmit the application.
+(If applicable, complete the payment before submission.)
+16. What should be done if all information for a myGov service application
+cannot be completed at once, or how can an incomplete application be saved?
+If, for any reason, all fields in the application form cannot be completed at once or all attachments
+cannot be uploaded together, you can save the application as a draft by clicking the “Save” button
+in the draft section of your profile.
+Later, the saved application can be accessed from your personal dashboard, edited as needed,
+and resubmitted. (If applicable, complete the payment before submission.)
+
+17. How can payments be made on myGov?
+The payment process on the myGov platform is carried out according to the instructions for each
+service.
+a) Online payment during application submission:
+While submitting the application, if online payment is required (as per the service instructions),
+you can complete the payment by clicking the “Make Payment” button after filling out the
+application form, using the online payment gateway.
+b) Payment through A-Challan:
+For each service, the application form provides the “Service Fee” box with the relevant A-
+Challan code and, if applicable, a link to the A-Challan system. Citizens can use this code to
+complete the payment via the A-Challan system and attach proof of payment to their application.
+c) Payment required at an intermediate stage of the service process:
+If payment is required at any stage of the service process, the citizen can log in to their personal
+dashboard, use the “Action Required” button, make the payment to the specified account,
+upload the proof of payment, and resubmit the application to the relevant department.
+
+18. How can I check the latest status or progress of my application on myGov?
+When an application is submitted through the myGov platform, the latest status of the
+application can be checked by first visiting the www.mygov.bd portal or the myGov app. There
+are two ways to do this:
+a) Using the “Latest Application Status” option on the myGov homepage:
+Click on the option, enter your mobile number and the tracking number received via SMS at
+the time of submission, then click Search to view the latest status of your application.
+b) Through your personal account:
+Log in as a citizen, go to your dashboard by clicking on your name icon, find the relevant
+service, and click on it to view the latest status of your application.
+
+19. Can applications for all services be submitted through myGov?
+Applications can be submitted on myGov only for those services that have been made available to
+citizens on the myGov platform. You should first check through the search option to see if your
+desired service is available.
+
+20. How will services be received after applying through myGov? Do I need to
+visit the office to get the service?
+myGov is an end-to-end digitized system, meaning that you can apply online and receive the
+service entirely online. Once the relevant department processes the service, you will be notified
+via SMS or by checking the service status.
+After that, you can download the required document from the Download option in the service
+tracking section of your personal dashboard. There is no need to visit the department in person
+to receive the service.
+
+21. How can SSC/HSC certificates or transcripts be verified for students going
+abroad?
+First, log in to the www.mygov.bd portal or the myGov app. Then, locate the service and click
+on its name to review the service-related information. If you are ready to apply according to the
+instructions, click the “Apply” button on this page to go to the application form.
+Fill out the application form, upload the relevant certificate/transcript in the attachments section,
+and complete the payment to submit the application. Once the service process is completed, you
+will receive a notification on your mobile, and you can also confirm completion from your
+personal dashboard. The document can then be downloaded from the Download option in the
+tracking section of your dashboard.
+Additionally:
+a) You can watch the video tutorial to understand the service application process.
+b) Assistance can be obtained from the National Call Center at 333-0-2.
+
+22. After applying for the SSC certificate/academic transcript verification for
+students going abroad, do I need to submit any hard copies to the education
+board?
+If the verification application is submitted through the myGov platform, there is no need to
+submit any hard copy to the board.
+
+23. I cannot find the download link for the verified SSC/HSC certificate. What
+should I do?
+Log in to the www.mygov.bd portal or the myGov app and click on “Latest Application Status.”
+Then, enter your mobile number and application tracking number, click Search, and download
+the service from the Download option.
+Alternatively, you can go to your personal dashboard, click on the relevant service, and download
+it from the Download option.
+
+24. What types of financial assistance are available through myGov and when
+can they be received?
+myGov is an integrated platform where applications can be submitted for various services
+provided by different government departments. Direct financial assistance is not provided by
+myGov itself.
+However, through the myGov platform, the following financial services are provided under the
+Secondary and Higher Education Division (3 services) and the Technical and Madrasa
+Education Division (3 services):
+a) Financial grants for private educational institutions
+b) Financial grants for teachers and staff of private educational institutions
+c) Financial grants for students
+Each year, applications for these services are accepted according to the notices issued by the
+respective departments.
+
+25. When paying both license fees and VAT through A-Challan, an
+Identification Number is mandatory. Which number should be provided here?
+The NID (National ID), Birth Registration, or TIN number should be provided as the
+identification number.
